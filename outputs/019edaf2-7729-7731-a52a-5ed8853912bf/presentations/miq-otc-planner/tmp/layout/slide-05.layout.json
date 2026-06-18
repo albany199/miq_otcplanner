@@ -1,0 +1,2260 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/64aw28",
+    "id": "64aw28",
+    "slide": 5,
+    "layoutId": "42b0da77-b69a-44b1-8eab-39a1cb5016fe",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "b9cb6e0d-71ac-44d0-98bc-01f74206c635",
+    "masterLayoutName": "Master",
+    "backgroundColor": "#F4F7FA",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Arial",
+      "Arial Narrow",
+      "Courier New"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "42b0da77-b69a-44b1-8eab-39a1cb5016fe",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "b9cb6e0d-71ac-44d0-98bc-01f74206c635",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "b9cb6e0d-71ac-44d0-98bc-01f74206c635",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "1",
+      "name": "kicker-marker",
+      "bbox": [
+        66,
+        65,
+        28,
+        6
+      ],
+      "geometry": "rect",
+      "fillColor": "#A02B93",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "2",
+      "name": "kicker-label",
+      "bbox": [
+        108,
+        60,
+        360,
+        20
+      ],
+      "geometry": "rect",
+      "text": "BUILD INPUTS",
+      "textPreview": "BUILD INPUTS",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12,
+        "typeface": "Arial",
+        "color": "#576474",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "BUILD INPUTS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "BUILD INPUTS",
+          "lineSpacingPercent": 105000,
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Arial",
+            "color": "#576474",
+            "bold": true,
+            "alignment": "left",
+            "lineSpacing": 1.05
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "BUILD INPUTS",
+              "fontSize": 12,
+              "typeface": "Arial",
+              "color": "#576474",
+              "bold": true,
+              "alignment": "left",
+              "lineSpacing": 1.05
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "3",
+      "bbox": [
+        66,
+        96,
+        760,
+        92
+      ],
+      "geometry": "rect",
+      "text": "Start with a reusable health data stack, not a bespoke one-off feed.",
+      "textPreview": "Start with a reusable health data stack, not a bespoke one-off feed.",
+      "resolvedFontSize": 40,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 40,
+        "typeface": "Arial Narrow",
+        "color": "#0E2841",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Start with a reusable health data stack, not a"
+          },
+          {
+            "index": 2,
+            "text": "bespoke one-off feed."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Start with a reusable health data stack, not a bespoke one-off feed.",
+          "lineSpacingPercent": 95000,
+          "resolvedTextStyle": {
+            "fontSize": 40,
+            "typeface": "Arial Narrow",
+            "color": "#0E2841",
+            "bold": true,
+            "alignment": "left",
+            "lineSpacing": 0.95
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Start with a reusable health data stack, not a bespoke one-off feed.",
+              "fontSize": 40,
+              "typeface": "Arial Narrow",
+              "color": "#0E2841",
+              "bold": true,
+              "alignment": "left",
+              "lineSpacing": 0.95
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b2hwfyxo",
+      "id": "4",
+      "bbox": [
+        68,
+        186,
+        760,
+        52
+      ],
+      "geometry": "rect",
+      "text": "The build should feel realistic: a deterministic health seed, an identity spine, then a small set of context signals that explain where and how to activate.",
+      "textPreview": "The build should feel realistic: a deterministic health seed, an identity spine, then a small set of context signals that explain where a...",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 18,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The build should feel realistic: a deterministic health seed, an identity spine, then a small set of"
+          },
+          {
+            "index": 2,
+            "text": "context signals that explain where and how to activate."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The build should feel realistic: a deterministic health seed, an identity spine, then a small set of context signals that explain where and how to activate.",
+          "lineSpacingPercent": 115000,
+          "resolvedTextStyle": {
+            "fontSize": 18,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.15
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "The build should feel realistic: a deterministic health seed, an identity spine, then a small set of context signals that explain where and how to activate.",
+              "fontSize": 18,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.15
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mhk3q5o7",
+      "id": "5",
+      "bbox": [
+        66,
+        681,
+        860,
+        20
+      ],
+      "geometry": "rect",
+      "text": "Sources: user-provided notes; OTC Planner codebase; MiQ Healthcare page.",
+      "textPreview": "Sources: user-provided notes; OTC Planner codebase; MiQ Healthcare page.",
+      "resolvedFontSize": 10.51,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 10.51,
+        "typeface": "Arial",
+        "color": "#7A8795",
+        "alignment": "left",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: user-provided notes; OTC Planner codebase; MiQ Healthcare page."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: user-provided notes; OTC Planner codebase; MiQ Healthcare page.",
+          "lineSpacingPercent": 105000,
+          "resolvedTextStyle": {
+            "fontSize": 10.51,
+            "typeface": "Arial",
+            "color": "#7A8795",
+            "alignment": "left",
+            "lineSpacing": 1.05
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: user-provided notes; OTC Planner codebase; MiQ Healthcare page.",
+              "fontSize": 10.51,
+              "typeface": "Arial",
+              "color": "#7A8795",
+              "alignment": "left",
+              "lineSpacing": 1.05
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "6",
+      "bbox": [
+        1172,
+        677,
+        42,
+        22
+      ],
+      "geometry": "rect",
+      "text": "05",
+      "textPreview": "05",
+      "resolvedFontSize": 12,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12,
+        "typeface": "Courier New",
+        "color": "#7A8795",
+        "alignment": "right",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "05"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "05",
+          "lineSpacingPercent": 105000,
+          "resolvedTextStyle": {
+            "fontSize": 12,
+            "typeface": "Courier New",
+            "color": "#7A8795",
+            "alignment": "right",
+            "lineSpacing": 1.05
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "05",
+              "fontSize": 12,
+              "typeface": "Courier New",
+              "color": "#7A8795",
+              "alignment": "right",
+              "lineSpacing": 1.05
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "7",
+      "bbox": [
+        64,
+        246,
+        188,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#0E2841",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bat47y1k",
+      "id": "8",
+      "bbox": [
+        76,
+        256,
+        164,
+        26
+      ],
+      "geometry": "rect",
+      "text": "Data layer",
+      "textPreview": "Data layer",
+      "resolvedFontSize": 13.2,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13.2,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Data layer"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Data layer",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 13.2,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Data layer",
+              "fontSize": 13.2,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mp0bi9s3",
+      "id": "9",
+      "bbox": [
+        252,
+        246,
+        282,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#0E2841",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4byhgn29",
+      "id": "10",
+      "bbox": [
+        264,
+        256,
+        258,
+        26
+      ],
+      "geometry": "rect",
+      "text": "What we assume MiQ uses",
+      "textPreview": "What we assume MiQ uses",
+      "resolvedFontSize": 13.2,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13.2,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "What we assume MiQ uses"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "What we assume MiQ uses",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 13.2,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "What we assume MiQ uses",
+              "fontSize": 13.2,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/twra5gbq",
+      "id": "11",
+      "bbox": [
+        534,
+        246,
+        322,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#0E2841",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m58z25kb",
+      "id": "12",
+      "bbox": [
+        546,
+        256,
+        298,
+        26
+      ],
+      "geometry": "rect",
+      "text": "How it maps to the build",
+      "textPreview": "How it maps to the build",
+      "resolvedFontSize": 13.2,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13.2,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "How it maps to the build"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "How it maps to the build",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 13.2,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "How it maps to the build",
+              "fontSize": 13.2,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/bq1oryts",
+      "id": "13",
+      "bbox": [
+        856,
+        246,
+        324,
+        46
+      ],
+      "geometry": "rect",
+      "fillColor": "#0E2841",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4nap4r65",
+      "id": "14",
+      "bbox": [
+        868,
+        256,
+        300,
+        26
+      ],
+      "geometry": "rect",
+      "text": "Planner output",
+      "textPreview": "Planner output",
+      "resolvedFontSize": 13.2,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 13.2,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Planner output"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Planner output",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 13.2,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Planner output",
+              "fontSize": 13.2,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/t83itgfm",
+      "id": "15",
+      "bbox": [
+        64,
+        292,
+        188,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mhk3q5o7",
+      "id": "16",
+      "bbox": [
+        76,
+        302,
+        164,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Clinical seed",
+      "textPreview": "Clinical seed",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Arial",
+        "color": "#0E2841",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Clinical seed"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Clinical seed",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Arial",
+            "color": "#0E2841",
+            "bold": true,
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Clinical seed",
+              "fontSize": 14,
+              "typeface": "Arial",
+              "color": "#0E2841",
+              "bold": true,
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/b2hwfyxo",
+      "id": "17",
+      "bbox": [
+        252,
+        292,
+        282,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4vmtwra5",
+      "id": "18",
+      "bbox": [
+        264,
+        302,
+        258,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Claims or treatment-coded cohorts resolved to privacy-safe tokens",
+      "textPreview": "Claims or treatment-coded cohorts resolved to privacy-safe tokens",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Claims or treatment-coded cohorts resolved to"
+          },
+          {
+            "index": 2,
+            "text": "privacy-safe tokens"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Claims or treatment-coded cohorts resolved to privacy-safe tokens",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Claims or treatment-coded cohorts resolved to privacy-safe tokens",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/tgfmlkjm",
+      "id": "19",
+      "bbox": [
+        534,
+        292,
+        322,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xc3ylc7u",
+      "id": "20",
+      "bbox": [
+        546,
+        302,
+        298,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Maps symptom input to ICD-10, Rx, or treatment concepts to create the base audience",
+      "textPreview": "Maps symptom input to ICD-10, Rx, or treatment concepts to create the base audience",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Maps symptom input to ICD-10, Rx, or treatment"
+          },
+          {
+            "index": 2,
+            "text": "concepts to create the base audience"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Maps symptom input to ICD-10, Rx, or treatment concepts to create the base audience",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Maps symptom input to ICD-10, Rx, or treatment concepts to create the base audience",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4r65wjud",
+      "id": "21",
+      "bbox": [
+        856,
+        292,
+        324,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/f6dcbulw",
+      "id": "22",
+      "bbox": [
+        868,
+        302,
+        300,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Deterministic seed size and audit trail",
+      "textPreview": "Deterministic seed size and audit trail",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Deterministic seed size and audit trail"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Deterministic seed size and audit trail",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Deterministic seed size and audit trail",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mlkjm1cf",
+      "id": "23",
+      "bbox": [
+        64,
+        376,
+        188,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xkf6dcbu",
+      "id": "24",
+      "bbox": [
+        76,
+        386,
+        164,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Identity spine",
+      "textPreview": "Identity spine",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Arial",
+        "color": "#0E2841",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Identity spine"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Identity spine",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Arial",
+            "color": "#0E2841",
+            "bold": true,
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Identity spine",
+              "fontSize": 14,
+              "typeface": "Arial",
+              "color": "#0E2841",
+              "bold": true,
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4zidonyd",
+      "id": "25",
+      "bbox": [
+        252,
+        376,
+        282,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fepkzupw",
+      "id": "26",
+      "bbox": [
+        264,
+        386,
+        258,
+        64
+      ],
+      "geometry": "rect",
+      "text": "MAIDs, CTV IDs, household IDs, ZIP/home geography",
+      "textPreview": "MAIDs, CTV IDs, household IDs, ZIP/home geography",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "MAIDs, CTV IDs, household IDs, ZIP/home"
+          },
+          {
+            "index": 2,
+            "text": "geography"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "MAIDs, CTV IDs, household IDs, ZIP/home geography",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "MAIDs, CTV IDs, household IDs, ZIP/home geography",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mtwra5gb",
+      "id": "27",
+      "bbox": [
+        534,
+        376,
+        322,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xobm58z2",
+      "id": "28",
+      "bbox": [
+        546,
+        386,
+        298,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Bridges the seed into targetable IDs and household-level planning geography",
+      "textPreview": "Bridges the seed into targetable IDs and household-level planning geography",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Bridges the seed into targetable IDs and"
+          },
+          {
+            "index": 2,
+            "text": "household-level planning geography"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Bridges the seed into targetable IDs and household-level planning geography",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Bridges the seed into targetable IDs and household-level planning geography",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/83itgfml",
+      "id": "29",
+      "bbox": [
+        856,
+        376,
+        324,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5sneloj",
+      "id": "30",
+      "bbox": [
+        868,
+        386,
+        300,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Addressable reach by screen and geography",
+      "textPreview": "Addressable reach by screen and geography",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Addressable reach by screen and geography"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Addressable reach by screen and geography",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Addressable reach by screen and geography",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7qpg3ex0",
+      "id": "31",
+      "bbox": [
+        64,
+        460,
+        188,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0bi9s36h",
+      "id": "32",
+      "bbox": [
+        76,
+        470,
+        164,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Context signals",
+      "textPreview": "Context signals",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Arial",
+        "color": "#0E2841",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Context signals"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Context signals",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Arial",
+            "color": "#0E2841",
+            "bold": true,
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Context signals",
+              "fontSize": 14,
+              "typeface": "Arial",
+              "color": "#0E2841",
+              "bold": true,
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pwb2hwfy",
+      "id": "33",
+      "bbox": [
+        252,
+        460,
+        282,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ed8v6psf",
+      "id": "34",
+      "bbox": [
+        264,
+        470,
+        258,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Weather, semantic search, retail POI, household propensity",
+      "textPreview": "Weather, semantic search, retail POI, household propensity",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Weather, semantic search, retail POI,"
+          },
+          {
+            "index": 2,
+            "text": "household propensity"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Weather, semantic search, retail POI, household propensity",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Weather, semantic search, retail POI, household propensity",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7y1kre1w",
+      "id": "35",
+      "bbox": [
+        534,
+        460,
+        322,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 36,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/wjudg7ad",
+      "id": "36",
+      "bbox": [
+        546,
+        470,
+        298,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Scores the seed on urgency, shopping behavior, and retail convenience",
+      "textPreview": "Scores the seed on urgency, shopping behavior, and retail convenience",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Scores the seed on urgency, shopping behavior, and"
+          },
+          {
+            "index": 2,
+            "text": "retail convenience"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Scores the seed on urgency, shopping behavior, and retail convenience",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Scores the seed on urgency, shopping behavior, and retail convenience",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 37,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p4r65wju",
+      "id": "37",
+      "bbox": [
+        856,
+        460,
+        324,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FBFAF7",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 38,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ih4byhgn",
+      "id": "38",
+      "bbox": [
+        868,
+        470,
+        300,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Volatile ZIPs, top terms, retail and household overlays",
+      "textPreview": "Volatile ZIPs, top terms, retail and household overlays",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Volatile ZIPs, top terms, retail and household overlays"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Volatile ZIPs, top terms, retail and household overlays",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Volatile ZIPs, top terms, retail and household overlays",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 39,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/72x4nap4",
+      "id": "39",
+      "bbox": [
+        64,
+        544,
+        188,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 40,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/val87ed8",
+      "id": "40",
+      "bbox": [
+        76,
+        554,
+        164,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Activation graph",
+      "textPreview": "Activation graph",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 14,
+        "typeface": "Arial",
+        "color": "#0E2841",
+        "bold": true,
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Activation graph"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Activation graph",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 14,
+            "typeface": "Arial",
+            "color": "#0E2841",
+            "bold": true,
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Activation graph",
+              "fontSize": 14,
+              "typeface": "Arial",
+              "color": "#0E2841",
+              "bold": true,
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 41,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/6psfil0r",
+      "id": "41",
+      "bbox": [
+        252,
+        544,
+        282,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 42,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "42",
+      "bbox": [
+        264,
+        554,
+        258,
+        64
+      ],
+      "geometry": "rect",
+      "text": "DSP routes, screen mix, channel eligibility, export schema",
+      "textPreview": "DSP routes, screen mix, channel eligibility, export schema",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "DSP routes, screen mix, channel eligibility,"
+          },
+          {
+            "index": 2,
+            "text": "export schema"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "DSP routes, screen mix, channel eligibility, export schema",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "DSP routes, screen mix, channel eligibility, export schema",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 43,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "43",
+      "bbox": [
+        534,
+        544,
+        322,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 44,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vixczed8",
+      "id": "44",
+      "bbox": [
+        546,
+        554,
+        298,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Packages the audience into line-item guidance rather than raw data dumps",
+      "textPreview": "Packages the audience into line-item guidance rather than raw data dumps",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Packages the audience into line-item guidance rather"
+          },
+          {
+            "index": 2,
+            "text": "than raw data dumps"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Packages the audience into line-item guidance rather than raw data dumps",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Packages the audience into line-item guidance rather than raw data dumps",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 45,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2x4nap4r",
+      "id": "45",
+      "bbox": [
+        856,
+        544,
+        324,
+        84
+      ],
+      "geometry": "rect",
+      "fillColor": "#FFFFFF",
+      "lineColor": "#D8D8E2",
+      "lineWidth": 1
+    },
+    {
+      "order": 46,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/donyd0z6",
+      "id": "46",
+      "bbox": [
+        868,
+        554,
+        300,
+        64
+      ],
+      "geometry": "rect",
+      "text": "Segment name, buying notes, and platform-ready outputs",
+      "textPreview": "Segment name, buying notes, and platform-ready outputs",
+      "resolvedFontSize": 12.4,
+      "resolvedTextStyle": {
+        "anchor": 2,
+        "fontSize": 12.4,
+        "typeface": "Arial",
+        "color": "#576474",
+        "alignment": "left",
+        "verticalAlignment": "middle",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Segment name, buying notes, and platform-ready"
+          },
+          {
+            "index": 2,
+            "text": "outputs"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Segment name, buying notes, and platform-ready outputs",
+          "lineSpacingPercent": 108000,
+          "resolvedTextStyle": {
+            "fontSize": 12.4,
+            "typeface": "Arial",
+            "color": "#576474",
+            "alignment": "left",
+            "lineSpacing": 1.08
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Segment name, buying notes, and platform-ready outputs",
+              "fontSize": 12.4,
+              "typeface": "Arial",
+              "color": "#576474",
+              "alignment": "left",
+              "lineSpacing": 1.08
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    },
+    {
+      "order": 47,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/k3q5o7qp",
+      "id": "47",
+      "bbox": [
+        154,
+        630,
+        970,
+        42
+      ],
+      "geometry": "roundRect",
+      "fillColor": "#12324F",
+      "lineWidth": 0
+    },
+    {
+      "order": 48,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vu9knih4",
+      "id": "48",
+      "bbox": [
+        188,
+        643,
+        902,
+        14
+      ],
+      "geometry": "rect",
+      "text": "Design assumption: OTC Planner reuses MiQ's existing health and identity stack, then adds a thin orchestration layer for symptom-led planning.",
+      "textPreview": "Design assumption: OTC Planner reuses MiQ's existing health and identity stack, then adds a thin orchestration layer for symptom-led plan...",
+      "resolvedFontSize": 12.51,
+      "resolvedTextStyle": {
+        "anchor": 1,
+        "fontSize": 12.51,
+        "typeface": "Arial",
+        "color": "#FFFFFF",
+        "bold": true,
+        "alignment": "center",
+        "verticalAlignment": "top",
+        "insets": {
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        }
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Design assumption: OTC Planner reuses MiQ's existing health and identity stack, then adds a thin orchestration layer for symptom-led planning."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Design assumption: OTC Planner reuses MiQ's existing health and identity stack, then adds a thin orchestration layer for symptom-led planning.",
+          "lineSpacingPercent": 105000,
+          "resolvedTextStyle": {
+            "fontSize": 12.51,
+            "typeface": "Arial",
+            "color": "#FFFFFF",
+            "bold": true,
+            "alignment": "center",
+            "lineSpacing": 1.05
+          },
+          "runs": [
+            {
+              "index": 1,
+              "text": "Design assumption: OTC Planner reuses MiQ's existing health and identity stack, then adds a thin orchestration layer for symptom-led planning.",
+              "fontSize": 12.51,
+              "typeface": "Arial",
+              "color": "#FFFFFF",
+              "bold": true,
+              "alignment": "center",
+              "lineSpacing": 1.05
+            }
+          ],
+          "marginLeft": 0
+        }
+      ],
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

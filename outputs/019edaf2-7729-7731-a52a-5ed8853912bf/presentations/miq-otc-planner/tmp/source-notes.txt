@@ -1,0 +1,28 @@
+MiQ OTC Planner presentation source notes
+
+Mode: create
+Audience: MiQ interview panel for Health Audience Product Manager role
+Final deck: \\wsl.localhost\Ubuntu\home\albanmurt\wf\repos\miq_otcplanner\outputs\miq-otc-planner-presentation.pptx
+
+User-provided source:
+- Product Manager Assessment.docx, provided by user. Used for assessment brief, required four areas, live review timing, OTC problem framing, and initial SLIDES section.
+- OTC Planner codebase in repo. Used for product mechanics, deterministic resolver steps, mock dataset names, prototype behavior, and demo metrics.
+
+Official MiQ sources:
+- MiQ homepage, https://www.wearemiq.com/. Used for "programmatic services and technology partner", Sigma plan/activate/optimize, watching/browsing/buying, partner-agnostic media positioning.
+- MiQ Healthcare Intelligence, https://www.wearemiq.com/us/healthcare. Used for healthcare data spine, compliance language, patient journey framing, and official healthcare dashboard asset.
+- MiQ HDI, https://www.wearemiq.com/us/hdi. Used for claims-connected ROI / healthcare measurement contrast.
+- MiQ Privacy & Compliance, https://www.wearemiq.com/us/policy/privacy-and-compliance. Used for privacy/compliance guardrail framing.
+
+Identity assets:
+- Official MiQ logo downloaded from https://www.wearemiq.com/_nuxt/logo.B0baRclm.png.
+- Official healthcare dashboard hero image downloaded from https://images.prismic.io/miq-website/Z-6cp3dAxsiBwSOY_healthcare-vertical-header.png.
+
+Prototype screenshots:
+- app-dashboard-top-clean.png and app-dashboard-full.png captured from local app at http://127.0.0.1:5174/.
+- Metrics shown are demo-safe mock outputs: 2,406 audience IDs, $20.95 estimated blended eCPM, 5% data integrity score, 55% CTV share, segment MIQ_OTC_ALLERGY_HIGH_INTENT_2026.
+
+Assumptions:
+- Vendor names such as Circana, NCSolutions, NielsenIQ, SafeGraph, Captify, Semcasting, Experian, and LiveRamp are illustrative partner categories from user notes and common industry patterns, not asserted as current MiQ contractual relationships.
+- The prototype uses synthetic/mock data only and should be described as functional demo logic, not production data coverage.
+- The "port into MiQ's audience builder" framing is a product architecture recommendation based on MiQ's public positioning and user notes, not a claim about MiQ's exact current UI or internal system design.

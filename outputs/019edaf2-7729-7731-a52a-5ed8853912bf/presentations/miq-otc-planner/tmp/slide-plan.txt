@@ -1,0 +1,21 @@
+MiQ OTC Planner slide plan
+
+Mode: create
+Primary profile: product-platform, with GTM/strategy gates
+Slide size: 1280x720
+Palette: ink #070817, paper #F6F4F0, purple #6047F7, magenta #E01C89, orange #FF7A19, yellow #F6C500, mint #00A878.
+Fonts: Arial Narrow for display headings, Arial for body, Courier New for page markers/segment names.
+Brand policy: use only official MiQ logo and official MiQ website assets; do not draw a pseudo-logo.
+
+Slide list:
+1. Cover and timing - claim: bridge clinical accuracy with CPG-speed activation.
+2. Problem table - claim: Rx frameworks are too narrow for OTC demand.
+3. Product vision - claim: one workflow converts symptom intent into media plans.
+4. Live demo - claim: the prototype proves workflow and mechanics.
+5. Build inputs - claim: reuse MiQ's health, identity, and activation stack rather than inventing a net-new platform.
+6. Join logic - claim: realistic joins map concepts across claims, IDs, geography, and media systems.
+7. Signal prep - claim: use the lightest reusable key that still preserves planning value and keeps costs down.
+8. Platform fit - claim: OTC should become a mode inside an existing audience builder, not a permanent standalone UI.
+9. Measurement - claim: OTC shifts from claims proof to SKU lift plus live proxies.
+10. Scale - claim: pilot expands into wellness and retail media.
+11. Panel discussion - claim: pressure-test the product assumptions with MiQ.
